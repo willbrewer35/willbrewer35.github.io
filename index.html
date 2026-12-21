@@ -1,46 +1,36 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Photo Gallery</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Will Brewer</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #080808;
+            color: #ffffff;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        h1 {
+            font-size: clamp(3rem, 12vw, 11rem);
+            font-weight: 900;
+            letter-spacing: -0.09em;
+            text-align: center;
+            line-height: 0.9;
+        }
+    </style>
 </head>
-
 <body>
-
-    <header>
-        <h1>photos gallery</h1>
-        <p style="font-size:15px"><strong>Will Brewer</strong> made this website so <strong>Wade Ballard </strong> would get his photos off his digital camera</p>
-        <p>Click on a picture to view and download it!</p>
-    </header>
-
-    <main>
-        <div id="gallery" class="gallery"></div>
-    </main>
-
-    <div id="imageViewer" class="image-viewer">
-        <button id="closeViewer" class="close-viewer">&times;</button>
-    
-        <div class="viewer-content">
-            <img id="fullImage" src="" alt="">
-    
-            <div class="viewer-controls">
-                <a id="downloadButton" href="" download>
-                    Download Image
-                </a>
-    
-                <p id="downloadCount">Downloads: 0</p>
-            </div>
-        </div>
-    </div>
-
-    <script>
-        const script = document.createElement("script");
-        script.src = "script.js?v=" + Date.now();
-        document.body.appendChild(script);
-    </script>
+    <h1>WILL BREWER</h1>
 </body>
-
 </html>
