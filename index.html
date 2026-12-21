@@ -4,37 +4,30 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Will Brewer</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            min-height: 100vh;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            background: #080808;
-            color: #ffffff;
-            font-family: Arial, Helvetica, sans-serif;
-        }
-
-        h1 {
-            font-size: clamp(3rem, 12vw, 11rem);
-            font-weight: 900;
-            letter-spacing: -0.09em;
-            text-align: center;
-            line-height: 0.9;
-        }
-    </style>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>WILL BREWER</h1>
+    <div class="site-shell">
+
+        <nav class="sidebar" id="sidebar">
+            <h2>Navigation</h2>
+            <a href="/">Home</a>
+            <a href="/wadepictures/">Wade Pictures</a>
+            
+            <button id="close-menu">Close Menu</button>
+        </nav>
+        <div class="page-wrapper" id="page-wrapper">
+
+            <button id="menu-button">☰</button>
+
+            <h1>WILL BREWER</h1>
+
+            <footer>
+                <p>No AI Used In The Creation Of This Website</p>
+            </footer>
+        </div>
+    </div>
 </body>
 
-<footer>
-    <p>No AI Used In The Creation Of This Website</p>
-</footer>
+
 </html>
