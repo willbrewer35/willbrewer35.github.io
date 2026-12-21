@@ -8,9 +8,4 @@ document.addEventListener('DOMContentLoaded', () => {
     menuButton.addEventListener('click', () => {
         site.classList.toggle('menu-open');
     });
-
-    // Close menu
-    closeButton.addEventListener('click', () => {
-        site.classList.remove('menu-open');
-    });
 });

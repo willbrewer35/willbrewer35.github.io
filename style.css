@@ -113,16 +113,6 @@ footer p {
     cursor: pointer;
 }
 
-/* Close button */
-
-#close-menu {
-    margin-top: 30px;
-    padding: 10px 16px;
-    background: #080808;
-    color: white;
-    border: none;
-    cursor: pointer;
-}
 
 /* OPEN MENU */
 
